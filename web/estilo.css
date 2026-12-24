@@ -151,3 +151,10 @@ footer p{margin:0;font-size:15px;max-width:62ch}
   .pelea .v-pelea{grid-column:1/-1;order:-1}
 }
 footer :focus-visible{outline-color:var(--sol)}
+/* Una columna: las bolas van encima de las tareas y se quedan a la vista al bajar por la lista */
+@media(max-width:900px){
+  .tablero{overflow-anchor:none;scroll-margin-top:16px}
+  .altar{order:-1;min-height:0;gap:6px;position:sticky;top:60px;z-index:2;background:#24449f;padding:16px 0 10px}
+  .noche .altar{position:static;background:none;gap:18px}
+  #estado{font-size:17px}
+}

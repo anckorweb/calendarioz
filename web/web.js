@@ -61,6 +61,8 @@ function invocar() {
   $('estado').textContent = '«Pide tres deseos.» Elige tus stickers.';
   $('deseos').innerHTML = DESEOS.map(([id, n]) => `<button type="button" aria-pressed="false" aria-label="${n}"><img src="img/s/${id}.webp" alt=""></button>`).join('');
   $('deseos').hidden = false; $('otra').hidden = false;
+  // En una columna, Shenron sale encima de las tareas: se sube hasta él
+  if (matchMedia('(max-width:900px)').matches) document.querySelector('.tablero').scrollIntoView();
 }
 $('deseos').addEventListener('click', (e) => {
   const b = e.target.closest('button');
