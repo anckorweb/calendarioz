@@ -44,7 +44,7 @@ Y sin castigos. Aquí no hay rachas que se rompan: si un día no haces nada, tus
 ## 🟠 Cómo funciona
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["✅ Haces 2 tareas"] --> B["🟠 Cae una bola"]
     B --> C{"¿Tienes las 7?"}
     C -- "Todavía no" --> A
