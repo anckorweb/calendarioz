@@ -102,7 +102,7 @@ nav a:hover{color:#b84300}
 .instalar li b{font-size:21px;font-weight:900}.instalar li b::after{content:"\A";white-space:pre}
 .instalar .ancho>img{position:absolute;right:0;top:-20px;width:150px}
 
-footer{background:var(--crema);border-top:3px solid var(--tinta);padding-block:44px}
+footer{background:var(--tinta);color:var(--crema);padding-block:44px}
 footer .ancho{display:flex;gap:40px;align-items:center;justify-content:space-between}
 footer p{margin:0;font-size:15px;max-width:62ch}
 .firma{display:grid;gap:8px;text-decoration:none;font-size:14px;flex:none}.firma img{width:190px}
@@ -150,3 +150,4 @@ footer p{margin:0;font-size:15px;max-width:62ch}
   .pelea .v-freezer img{transform:none;object-position:70% 0}
   .pelea .v-pelea{grid-column:1/-1;order:-1}
 }
+footer :focus-visible{outline-color:var(--sol)}
