@@ -134,3 +134,8 @@ footer p{margin:0;font-size:15px;max-width:62ch}
 .faq h3{margin:0;font-size:21px;font-weight:900;line-height:1.3;color:#b84300}
 .faq p{margin:6px 0 0;max-width:60ch}
 @media(max-width:900px){.faq .lista{grid-template-columns:1fr}}
+.texto .otro{font-size:17px;margin:18px 0 0}
+.sistemas{display:flex;gap:10px;margin-top:28px}
+.sistemas button{border:3px solid var(--tinta);background:#fff;color:var(--tinta);border-radius:12px;padding:10px 20px;font:800 17px Nunito,sans-serif;cursor:pointer}
+.sistemas [aria-pressed=true]{background:var(--sol)}
+.instalar ol[hidden]{display:none}

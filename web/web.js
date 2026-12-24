@@ -1,6 +1,26 @@
 'use strict';
 const $ = (id) => document.getElementById(id);
 
+// ── Descarga según el ordenador: por defecto Mac; en Windows cambian los botones y los pasos ──
+const MAC = ['Mac', 'descargas/CalendarioZ-Mac.dmg?v=4']; const WIN = ['Windows', 'descargas/CalendarioZ-Windows.exe?v=1'];
+const verPasos = (so) => {
+  document.querySelectorAll('[data-pasos]').forEach((n) => { n.hidden = n.dataset.pasos !== so; });
+  document.querySelectorAll('[data-ver]').forEach((n) => n.setAttribute('aria-pressed', n.dataset.ver === so));
+};
+document.querySelectorAll('[data-ver]').forEach((n) => n.addEventListener('click', () => verPasos(n.dataset.ver)));
+const agente = navigator.userAgent;
+if (/Windows NT/.test(agente)) {
+  document.querySelectorAll('[data-so]').forEach((n) => { n.textContent = WIN[0]; });
+  document.querySelectorAll('[data-descarga]').forEach((n) => { n.href = WIN[1]; });
+  document.querySelector('[data-otro]').innerHTML = `También para <a href="${MAC[1]}" download>${MAC[0]}</a>`;
+  verPasos('win');
+} else if (/Android|iPhone|iPad/.test(agente) || (/Macintosh/.test(agente) && navigator.maxTouchPoints > 1)) {
+  // En el móvil no se puede instalar: los botones llevan a elegir ordenador
+  document.querySelectorAll('[data-so]').forEach((n) => { n.textContent = 'ordenador'; });
+  document.querySelectorAll('[data-descarga]').forEach((n) => { n.href = '#instalar'; n.removeAttribute('download'); });
+  document.querySelector('[data-otro]').textContent = 'Para Mac y Windows. Ábrelo desde tu ordenador para instalarlo.';
+}
+
 // ── Demostración: las mismas reglas que la app (2 tareas = 1 bola; 7 bolas = 3 deseos) ──
 const TAREAS = ['Entrenar', 'Llamar a mamá', 'Hacer la compra', 'Pagar la luz', 'Reunión de equipo', 'Regar las plantas', 'Responder correos', 'Ir al dentista', 'Poner lavadora', 'Sacar al perro', 'Revisar facturas', 'Cocinar arroz', 'Ordenar la mesa', 'Salvar la Tierra'];
 const DESEOS = [['vegeta', 'Vegeta'], ['bulma', 'Bulma'], ['krilin', 'Krilin'], ['goku-nino', 'Goku'], ['androide-18', 'Androide 18'], ['kaio', 'Kaio']];

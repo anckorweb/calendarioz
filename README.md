@@ -8,6 +8,7 @@
 
 ![Precio: 0 €](https://img.shields.io/badge/precio-0_€-f4690f?style=for-the-badge)
 ![Para Mac](https://img.shields.io/badge/macOS-12_o_posterior-17307d?style=for-the-badge&logo=apple&logoColor=white)
+![Para Windows](https://img.shields.io/badge/Windows-10_y_11-2796e4?style=for-the-badge)
 ![40 stickers](https://img.shields.io/badge/stickers-40-ffc928?style=for-the-badge)
 
 **[⬇️ Descargar gratis](https://calendarioz.constelladev.com)** · [🎮 Probar el juego en la web](https://calendarioz.constelladev.com/#prueba) · [🇬🇧 English](README.en.md)
@@ -72,7 +73,7 @@ Son **14 tareas por cada visita de Shenron**. Cuentan las que tienen hora; los e
 | 📌 | **Súper recordatorios** para lo que no se puede olvidar |
 | 🔍 | **Buscador** para encontrar cualquier evento |
 | ↩️ | **Deshacer y rehacer**, incluso lo que has movido o borrado |
-| 🌙 | **Modo oscuro**, según lo tengas en tu Mac |
+| 🌙 | **Modo oscuro**, según lo tengas en tu ordenador |
 | 💬 | **Frases con humor** que cambian según cómo lleves el día |
 
 <div align="center">
@@ -99,14 +100,26 @@ Conseguirlos todos cuesta unas 140 tareas. Para entonces, tendrás la casa orden
 
 ## 💾 Instalación
 
-Necesitas un Mac con **macOS 12 o posterior**, con chip de Apple o Intel.
+Descarga el instalador desde [calendarioz.constelladev.com](https://calendarioz.constelladev.com). La web te ofrece el de tu ordenador.
 
-1. **Descarga** el instalador desde [calendarioz.constelladev.com](https://calendarioz.constelladev.com) y ábrelo.
+### 🍎 En Mac (macOS 12 o posterior, Apple o Intel)
+
+1. **Abre** `CalendarioZ-Mac.dmg`.
 2. **Arrastra** CalendarioZ a la carpeta Aplicaciones.
 3. **Ábrelo** y apunta tu primera tarea. «Instalar CalendarioZ» también vale.
 
 > [!NOTE]
 > **¿Tu Mac dice que no puede verificar la app?** Es normal: no está registrada en Apple. Ve a **Ajustes del Sistema → Privacidad y seguridad** y pulsa **Abrir igualmente**. Solo pasa la primera vez.
+
+### 🪟 En Windows (10 u 11)
+
+1. **Abre** `CalendarioZ-Windows.exe`.
+2. **Espera** un momento: se instala sola y se abre al terminar.
+
+> [!NOTE]
+> **¿Sale un aviso azul de Windows?** Es normal: la app no está registrada en Microsoft. Pulsa **Más información** y luego **Ejecutar de todas formas**.
+
+Al cerrar la ventana en Windows, la app sigue junto al reloj para poder avisarte. Para cerrarla del todo, haz clic derecho en su icono y elige **Salir**.
 
 ## ⌨️ Atajos de teclado
 
@@ -118,9 +131,9 @@ Necesitas un Mac con **macOS 12 o posterior**, con chip de Apple o Intel.
 | <kbd>/</kbd> | Buscar |
 | <kbd>H</kbd> | Marcar como hecho el evento elegido |
 | <kbd>⌫</kbd> | Borrar el evento elegido |
-| <kbd>⌘</kbd> <kbd>Z</kbd> | Deshacer |
-| <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Z</kbd> | Rehacer |
-| <kbd>⌥</kbd> + arrastrar | Duplicar el evento |
+| <kbd>⌘</kbd> <kbd>Z</kbd> · en Windows, <kbd>Ctrl</kbd> <kbd>Z</kbd> | Deshacer |
+| <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Z</kbd> · en Windows, <kbd>Ctrl</kbd> <kbd>Y</kbd> | Rehacer |
+| <kbd>⌥</kbd> + arrastrar · en Windows, <kbd>Alt</kbd> + arrastrar | Duplicar el evento |
 
 ## ❓ Preguntas frecuentes
 
@@ -133,13 +146,13 @@ Sí. No hay versión de pago, ni compras, ni anuncios, ni hace falta crear una c
 <details>
 <summary><b>¿Dónde se guardan mis eventos?</b></summary>
 
-Solo en tu ordenador. Para ver el archivo, usa el menú **CalendarioZ → Abrir carpeta de datos**.
+Solo en tu ordenador. Para ver el archivo, usa el menú **CalendarioZ → Abrir carpeta de datos**. En Windows, pulsa <kbd>Alt</kbd> para ver el menú.
 </details>
 
 <details>
-<summary><b>¿Hay versión para Windows o para el móvil?</b></summary>
+<summary><b>¿Hay versión para el móvil?</b></summary>
 
-De momento, solo se puede descargar para Mac.
+No, de momento solo para Mac y Windows.
 </details>
 
 <details>
@@ -155,7 +168,8 @@ CalendarioZ está hecho con [Electron](https://www.electronjs.org) y JavaScript,
 ```bash
 npm install
 npm start                 # abre la app
-npm run instalador-mac    # crea dist/CalendarioZ-Mac.dmg
+npm run instalador-mac        # crea dist/CalendarioZ-Mac.dmg
+npm run instalador-windows    # crea dist/CalendarioZ-Windows.exe
 ```
 
 ### Cómo está montado

@@ -209,7 +209,7 @@ function menu() {
     { label: 'Edición', submenu: [
       // En un campo de texto deshace lo escrito; fuera, el último cambio del calendario (lo decide la ventana).
       { label: 'Deshacer', accelerator: 'CmdOrCtrl+Z', click: () => ventana && ventana.webContents.send('deshacer', false) },
-      { label: 'Rehacer', accelerator: 'Shift+CmdOrCtrl+Z', click: () => ventana && ventana.webContents.send('deshacer', true) },
+      { label: 'Rehacer', accelerator: MAC ? 'Shift+Cmd+Z' : 'Ctrl+Y', click: () => ventana && ventana.webContents.send('deshacer', true) },
       { type: 'separator' },
       { role: 'cut', label: 'Cortar' }, { role: 'copy', label: 'Copiar' }, { role: 'paste', label: 'Pegar' }, { role: 'selectAll', label: 'Seleccionar todo' },
     ] },

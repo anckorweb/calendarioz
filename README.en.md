@@ -4,7 +4,7 @@
 
 [Español](README.md) · **English**
 
-**A free calendar for Mac that rewards you for getting things done.** Every two finished tasks earn you a dragon ball. Collect all seven and Shenron appears to grant you three wishes, which you use to unlock characters.
+**A free calendar for Mac and Windows that rewards you for getting things done.** Every two finished tasks earn you a dragon ball. Collect all seven and Shenron appears to grant you three wishes, which you use to unlock characters.
 
 No account, no ads, no paid version. The app itself is in Spanish.
 
@@ -22,11 +22,10 @@ No account, no ads, no paid version. The app itself is in Spanish.
 
 ## Installing
 
-You need a Mac with macOS 12 or later, Apple silicon or Intel.
+Get the installer from [the website](https://calendarioz.constelladev.com).
 
-1. Download the installer from [the website](https://calendarioz.constelladev.com) and open it.
-2. Drag CalendarioZ to the Applications folder.
-3. Open it. If your Mac says it can't verify the app, go to *System Settings → Privacy & Security* and click *Open Anyway*. This only happens the first time.
+- **Mac** (macOS 12 or later, Apple silicon or Intel): open it and drag CalendarioZ to Applications. If your Mac says it can't verify the app, go to *System Settings → Privacy & Security* and click *Open Anyway*.
+- **Windows** (10 or 11): open it and it installs by itself. If a blue warning appears, click *More info* and then *Run anyway*.
 
 ## For developers
 
@@ -35,7 +34,8 @@ Built with Electron and plain JavaScript. You need [Node.js](https://nodejs.org)
 ```bash
 npm install
 npm start                 # opens the app
-npm run instalador-mac    # builds dist/CalendarioZ-Mac.dmg
+npm run instalador-mac        # builds dist/CalendarioZ-Mac.dmg
+npm run instalador-windows    # builds dist/CalendarioZ-Windows.exe
 ```
 
 Issues and pull requests are welcome, in Spanish or English. The [Spanish README](README.md) has more detail.
