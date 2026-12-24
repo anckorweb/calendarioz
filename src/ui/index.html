@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
+<title>CalendarioZ</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div id="app">
+  <aside id="lateral">
+    <div class="arrastre"></div>
+    <div id="minimes"></div>
+    <div class="buscador">
+      <input id="buscar" type="search" placeholder="Buscar eventos…  (/)" autocomplete="off">
+    </div>
+    <div id="resultados" hidden></div>
+    <div id="categorias">
+      <div class="titulo-seccion">Categorías <button id="b-categorias" title="Crear, cambiar u ordenar categorías">Editar</button></div>
+      <ul id="lista-categorias"></ul>
+    </div>
+    <!-- Tarjeta con el GIF, las bolas de dragón y el botón de los stickers. La pinta pintarTarjeta() en app.js -->
+    <div id="deseos" hidden></div>
+    <div class="pie-lateral">
+      <label class="interruptor"><input type="checkbox" id="ver-hechos" checked> Ver las hechas</label>
+      <label class="interruptor"><input type="checkbox" id="ver-findes" checked> Fines de semana</label>
+      <label class="interruptor"><input type="checkbox" id="avisos-on"> Avisos</label>
+      <button id="b-actualizar" hidden></button>
+    </div>
+  </aside>
+  <main id="principal">
+    <header id="barra">
+      <div class="izq">
+        <h1 id="titulo-periodo"></h1>
+        <span id="semana-num"></span>
+        <span id="frase-dia" hidden></span>
+      </div>
+      <div class="der">
+        <button id="b-hoy" class="boton">Hoy</button>
+        <div class="flechas">
+          <button id="b-ant" class="boton icono" title="Anterior (←)">‹</button>
+          <button id="b-sig" class="boton icono" title="Siguiente (→)">›</button>
+        </div>
+        <div class="segmentos" id="selector-vista">
+          <button data-vista="dia">Día</button>
+          <button data-vista="semana">Semana</button>
+          <button data-vista="mes">Mes</button>
+        </div>
+      </div>
+    </header>
+    <div id="vista"></div>
+  </main>
+  <section id="panel" hidden></section>
+</div>
+<div id="modal" hidden></div>
+<div id="aviso-flotante" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

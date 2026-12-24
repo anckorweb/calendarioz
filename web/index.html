@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CalendarioZ: el calendario gratis con bolas de dragón</title>
+<meta name="description" content="Calendario gratis para Mac inspirado en Dragon Ball. Cada dos tareas hechas ganas una bola; con las siete, Shenron te concede tres deseos. Sin cuenta y sin anuncios.">
+<meta property="og:title" content="CalendarioZ: el calendario gratis con bolas de dragón">
+<meta property="og:description" content="Marca tareas, reúne las siete bolas y pide tus deseos. Gratis para Mac.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://calendarioz.constelladev.com/">
+<meta property="og:image" content="https://calendarioz.constelladev.com/img/app-semana.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://calendarioz.constelladev.com/">
+<link rel="icon" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fuentes/dela.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css?v=2">
+</head>
+<body>
+<header class="barra">
+  <a class="marca" href="#inicio"><img src="img/icono.webp" alt="" width="44" height="44">CalendarioZ</a>
+  <nav><a href="#prueba">Pruébalo</a><a href="#funciones">Qué hace</a><a href="#stickers">Stickers</a><a href="#instalar">Instalar</a><a href="/codigo" target="_blank" rel="noopener">GitHub</a></nav>
+  <a class="boton chico" href="descargas/CalendarioZ-Mac.dmg?v=3" download>Descargar gratis</a>
+</header>
+
+<main>
+<section class="portada" id="inicio">
+  <div class="sol" aria-hidden="true"></div>
+  <div class="nube n1" aria-hidden="true"></div><div class="nube n2" aria-hidden="true"></div><div class="nube n3" aria-hidden="true"></div>
+  <div class="texto">
+    <h1>Marca tareas. Reúne las siete bolas.</h1>
+    <p>CalendarioZ organiza tu semana como cualquier calendario serio. La diferencia es que aquí, cuando cumples, aparece Shenron.</p>
+    <div class="accion">
+      <a class="boton" href="descargas/CalendarioZ-Mac.dmg?v=3" download>Descargar gratis para Mac</a>
+      <span class="precio"><b>0 €</b> Sin cuenta, sin anuncios</span>
+    </div>
+  </div>
+  <img class="goku" src="img/goku.webp" alt="Goku de niño volando en su nube" width="1144" height="1160">
+  <figure class="ventana"><img src="img/app-semana.webp" alt="Vista de semana de CalendarioZ, con tareas de colores, stickers y cinco bolas de dragón conseguidas" width="1800" height="1125"></figure>
+</section>
+
+<section class="prueba" id="prueba">
+  <div class="ancho">
+    <h2>Pruébalo: invoca a Shenron</h2>
+    <p class="entrada">Cada dos tareas hechas cae una bola. Marca las catorce y mira el cielo.</p>
+    <div class="tablero">
+      <div class="tareas" id="tareas" role="group" aria-label="Tareas de ejemplo"></div>
+      <div class="altar">
+        <div class="bolas" id="bolas" aria-hidden="true"></div>
+        <img class="shenron" id="shenron" src="img/shenron.webp" alt="" width="900" height="856">
+        <p id="estado" role="status">El radar todavía no detecta ninguna bola.</p>
+        <div id="deseos" class="deseos" hidden></div>
+        <button class="otra" id="otra" type="button" hidden>Empezar otra vez</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="funciones" id="funciones">
+  <div class="ancho">
+    <h2>Debajo de la broma hay un calendario de verdad</h2>
+    <div class="dos">
+      <figure class="ventana"><img src="img/app-mes.webp" alt="Vista de mes de CalendarioZ" width="1800" height="1125" loading="lazy"></figure>
+      <ul class="lista">
+        <li><b>Día, semana y mes</b>Cambia de vista con una tecla: D, W o M.</li>
+        <li><b>Todo se arrastra</b>Mueve un evento, estíralo o duplícalo sin abrir ningún formulario.</li>
+        <li><b>Eventos que se repiten</b>Cada día, cada semana, cada mes o solo los laborables.</li>
+        <li><b>Avisos a tiempo</b>Una notificación antes de cada evento.</li>
+      </ul>
+    </div>
+    <div class="dos reves">
+    <ul class="lista">
+      <li><b>Categorías a tu gusto</b>Con su nombre, su color y su orden.</li>
+      <li><b>Súper recordatorios</b>Una franja arriba del día para lo que no se puede olvidar.</li>
+      <li><b>Buscador</b>Pulsa / y encuentra cualquier evento.</li>
+      <li><b>Deshacer sin miedo</b>⌘Z también funciona con lo que has movido o borrado.</li>
+    </ul>
+    <figure class="ventana"><img src="img/app-evento.webp" alt="Un evento abierto en CalendarioZ, con su categoría, horas, repetición, color, pegatina y aviso" width="1800" height="1125" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="stickers" id="stickers">
+  <div class="ancho">
+    <h2>40 stickers por conseguir</h2>
+    <p class="entrada">Empiezas con 12. Los demás se los pides a Shenron: tres deseos cada vez que juntas las siete bolas. Luego los pegas en tus días y en tus eventos.</p>
+    <div class="escenas">
+      <figure><div class="ventana"><img src="img/app-shenron.webp" alt="Shenron aparece sobre el calendario: tienes tres deseos" width="1600" height="1000" loading="lazy"></div><figcaption>Juntas las siete bolas y aparece Shenron.</figcaption></figure>
+      <figure><div class="ventana"><img src="img/app-elegir.webp" alt="Pantalla para elegir personaje, con los stickers conseguidos a color y el resto en gris" width="1600" height="847" loading="lazy"></div><figcaption>Eliges personaje y pasa a ser tuyo.</figcaption></figure>
+    </div>
+    <div class="album" id="album"></div>
+    <p class="nota">Hay ocho ocultos. No te vamos a decir cuáles.</p>
+  </div>
+</section>
+
+<section class="gratis">
+  <div class="ancho">
+    <strong class="cero">0 €</strong>
+    <div>
+      <h2>Gratis. Sin truco ni versión de pago.</h2>
+      <ul>
+        <li>No hay suscripción ni compras dentro de la app.</li>
+        <li>No hace falta crear una cuenta.</li>
+        <li>No tiene anuncios.</li>
+        <li>Tus eventos se guardan en tu ordenador.</li>
+        <li>El código está a la vista en <a href="/codigo" target="_blank" rel="noopener">GitHub</a>.</li>
+      </ul>
+      <a class="boton" href="descargas/CalendarioZ-Mac.dmg?v=3" download>Descargar gratis para Mac</a>
+      <p class="nota">Unos 211 MB. Para Mac con chip de Apple o Intel, macOS 12 o posterior.</p>
+    </div>
+  </div>
+</section>
+
+<section class="instalar" id="instalar">
+  <div class="ancho">
+    <h2>Instalarlo es más fácil que subir la torre de Karin</h2>
+    <ol>
+      <li><b>Descarga y abre</b>Haz doble clic en CalendarioZ-Mac.dmg.</li>
+      <li><b>Arrastra</b>Lleva el icono a la carpeta Aplicaciones.</li>
+      <li><b>Abre CalendarioZ</b>Si tu Mac dice que no puede verificarlo, ve a Ajustes del Sistema, entra en Privacidad y seguridad y pulsa «Abrir igualmente». Solo pasa la primera vez.</li>
+    </ol>
+    <img class="karin" src="img/s/karin.webp" alt="Karin con su bastón" loading="lazy">
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="ancho">
+    <p>CalendarioZ es un proyecto gratuito hecho por fans. No es un producto oficial ni tiene relación con los titulares de Dragon Ball, cuyos personajes y marcas pertenecen a sus dueños. <a href="/codigo" target="_blank" rel="noopener">Ver el código en GitHub</a></p>
+    <a class="firma" href="https://www.constelladev.com/" target="_blank" rel="noopener"><span>Diseñada y desarrollada por</span><img src="img/logo-constelladev.png" alt="Constelladev" width="504" height="89" loading="lazy"></a>
+  </div>
+</footer>
+<script src="web.js?v=2"></script>
+</body>
+</html>

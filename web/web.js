@@ -1,0 +1,87 @@
+'use strict';
+const $ = (id) => document.getElementById(id);
+
+// ── Demostración: las mismas reglas que la app (2 tareas = 1 bola; 7 bolas = 3 deseos) ──
+const TAREAS = ['Entrenar', 'Llamar a mamá', 'Hacer la compra', 'Pagar la luz', 'Reunión de equipo', 'Regar las plantas', 'Responder correos', 'Ir al dentista', 'Poner lavadora', 'Sacar al perro', 'Revisar facturas', 'Cocinar arroz', 'Ordenar la mesa', 'Salvar la Tierra'];
+const DESEOS = [['vegeta', 'Vegeta'], ['bulma', 'Bulma'], ['krilin', 'Krilin'], ['goku-nino', 'Goku'], ['androide-18', 'Androide 18'], ['kaio', 'Kaio']];
+// Posición de las estrellas de cada bola
+const ESTRELLAS = [[[50, 50]], [[34, 38], [66, 62]], [[50, 30], [30, 66], [70, 66]], [[50, 24], [24, 50], [76, 50], [50, 76]], [[30, 30], [70, 30], [50, 50], [30, 72], [70, 72]], [[32, 24], [68, 24], [32, 50], [68, 50], [32, 76], [68, 76]], [[50, 20], [24, 35], [76, 35], [50, 50], [24, 67], [76, 67], [50, 80]]];
+const estrella = ([x, y]) => {
+  const p = [];
+  for (let k = 0; k < 10; k++) { const r = k % 2 ? 5 : 12; const a = -Math.PI / 2 + k * Math.PI / 5; p.push((x + r * Math.cos(a)).toFixed(1) + ',' + (y + r * Math.sin(a)).toFixed(1)); }
+  return `<polygon points="${p.join(' ')}"/>`;
+};
+const seccion = $('prueba');
+let bolas = 0; let quedan = 3;
+
+$('bolas').innerHTML = ESTRELLAS.map(() => '<i></i>').join('');
+$('tareas').innerHTML = TAREAS.map((t) => `<button type="button" aria-pressed="false">${t}</button>`).join('');
+$('tareas').addEventListener('click', (e) => {
+  const b = e.target.closest('button');
+  if (!b || bolas === 7) return;
+  b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true');
+  contar();
+});
+function contar() {
+  const hechas = document.querySelectorAll('#tareas [aria-pressed=true]').length;
+  bolas = Math.floor(hechas / 2);
+  [...$('bolas').children].forEach((n, k) => {
+    const on = k < bolas;
+    if (on === n.classList.contains('on')) return;
+    n.classList.toggle('on', on);
+    n.innerHTML = on ? `<svg viewBox="0 0 100 100">${ESTRELLAS[k].map(estrella).join('')}</svg>` : '';
+  });
+  if (bolas === 7) return invocar();
+  $('estado').textContent = !hechas ? 'El radar todavía no detecta ninguna bola.'
+    : hechas % 2 ? 'Una tarea más y cae otra bola.' : `${bolas} de 7. ${bolas > 4 ? 'El cielo se está poniendo raro…' : '¡Sigue así!'}`;
+}
+function invocar() {
+  quedan = 3;
+  seccion.classList.add('noche');
+  $('estado').textContent = '«Pide tres deseos.» Elige tus stickers.';
+  $('deseos').innerHTML = DESEOS.map(([id, n]) => `<button type="button" aria-pressed="false" aria-label="${n}"><img src="img/s/${id}.webp" alt=""></button>`).join('');
+  $('deseos').hidden = false; $('otra').hidden = false;
+}
+$('deseos').addEventListener('click', (e) => {
+  const b = e.target.closest('button');
+  if (!b || !quedan || b.classList.contains('mio')) return;
+  b.classList.add('mio'); b.setAttribute('aria-pressed', 'true'); quedan--;
+  const n = b.getAttribute('aria-label');
+  $('estado').textContent = quedan ? `¡${n} es tuyo! Te ${quedan === 1 ? 'queda 1 deseo' : `quedan ${quedan} deseos`}.` : 'Deseos concedidos. En la app te los quedas.';
+});
+$('otra').addEventListener('click', () => {
+  document.querySelectorAll('#tareas button').forEach((b) => b.setAttribute('aria-pressed', 'false'));
+  seccion.classList.remove('noche'); $('deseos').hidden = true; $('otra').hidden = true;
+  contar(); $('tareas').firstElementChild.focus();
+});
+
+// ── Álbum: los 32 visibles y los 8 ocultos, como en la app ──
+const ALBUM = { 'mr-satan': 'Mr. Satán', piccolo: 'Piccolo', 'abuelo-gohan': 'Abuelo Gohan', roshi: 'Maestro Roshi', oolong: 'Oolong', pilaf: 'Pilaf', yajirobe: 'Yajirobe', karin: 'Karin', chaoz: 'Chaoz', baba: 'Uranai Baba', 'androide-8': 'Androide 8', 'bola-4-estrellas': 'Bola de 4 estrellas', 'goku-nino': 'Goku', krilin: 'Krilin', bulma: 'Bulma', yamcha: 'Yamcha', chichi: 'Chi-Chi', launch: 'Launch', tenshinhan: 'Ten Shin Han', 'tao-pai-pai': 'Tao Pai Pai', 'piccolo-daimao': 'Piccolo Daimao', 'goku-nube': 'Goku en la nube', kaio: 'Kaio', raditz: 'Raditz', nappa: 'Nappa', vegeta: 'Vegeta', dende: 'Dende', ginyu: 'Ginyu', 'androide-16': 'Androide 16', 'androide-17': 'Androide 17', 'androide-18': 'Androide 18', videl: 'Videl' };
+$('album').innerHTML = Object.entries(ALBUM).map(([id, n]) => `<span title="${n}"><img src="img/s/${id}.webp" alt="${n}" loading="lazy"></span>`).join('')
+  + '<span class="oculto" role="img" aria-label="Sticker oculto">?</span>'.repeat(8);
+
+// ── Parallax: cada capa se mueve a su ritmo al bajar y un poco con el ratón ──
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const q = (s) => document.querySelector(s);
+  // [elemento, cuánto se queda atrás al bajar, cuánto sigue al ratón]
+  const portada = [['.sol', .42, -10], ['.n1', .16, -34], ['.n2', .3, 26], ['.n3', .55, -18], ['.goku', .2, 22]].map(([s, v, r]) => ({ n: q('.portada ' + s), v, r }));
+  // Fuera de la portada: se desplazan según lo lejos que estén del centro de la pantalla
+  const sueltos = [['.cero', .14], ['.karin', .22]].map(([s, v]) => ({ n: q(s), v, y: 0 }));
+  let rx = 0; let ry = 0; let pedido = false; let alto = 0;
+  const mover = () => {
+    pedido = false;
+    const y = scrollY; const f = innerWidth <= 640 ? .5 : 1;
+    if (y < alto) for (const c of portada) c.n.style.translate = `${(rx * c.r).toFixed(1)}px ${(y * c.v * f + ry * c.r * .6).toFixed(1)}px`;
+    for (const c of sueltos) { const d = c.y - y - innerHeight / 2; if (Math.abs(d) < innerHeight) c.n.style.translate = `0 ${(d * c.v * f).toFixed(1)}px`; }
+  };
+  const pedir = () => { if (!pedido) { pedido = true; requestAnimationFrame(mover); } };
+  const medir = () => {
+    alto = q('.portada').offsetHeight;
+    for (const c of sueltos) { c.n.style.translate = 'none'; const r = c.n.getBoundingClientRect(); c.y = r.top + scrollY + r.height / 2; }
+    pedir();
+  };
+  // Las imágenes diferidas y la demo cambian el alto de la página: se vuelve a medir
+  new ResizeObserver(medir).observe(document.body);
+  addEventListener('scroll', pedir, { passive: true });
+  if (matchMedia('(hover: hover)').matches) q('.portada').addEventListener('pointermove', (e) => { rx = e.clientX / innerWidth - .5; ry = e.clientY / innerHeight - .5; pedir(); });
+}

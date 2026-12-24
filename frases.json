@@ -1,0 +1,425 @@
+{
+  "hecha": [
+    "¡Fuera de combate!",
+    "Una menos. El ki, intacto",
+    "Tachada sin despeinarte el pelo de punta",
+    "Ni ha visto venir el golpe",
+    "Siguiente rival, por favor",
+    "K. O. en el primer asalto",
+    "Otra al suelo. ¿Quién va ahora?",
+    "Ha durado menos que un plato de arroz"
+  ],
+  "diaEmpezando": [
+    "El radar detecta {quedan} tareas. ¡Allá vamos!",
+    "Súbete a la nube, que hoy hay lío",
+    "Siguiente combate: elige rival",
+    "Calentando el ki… y el café",
+    "Hoy se entrena con más gravedad: {total} tareas",
+    "Has abierto la cápsula y había {quedan} tareas dentro",
+    "Cada casilla que marcas te sube el nivel de energía",
+    "No hay habichuela mágica que haga esto por ti. ¡Vamos!",
+    "Roshi: «Date prisa, que he quedado con una señorita»"
+  ],
+  "diaBien": [
+    "Más de la mitad. El rastreador echa humo",
+    "{hechas} fuera de combate, quedan {quedan}",
+    "Vas en nube y sin escalas",
+    "Se te está poniendo el pelo de punta. Buena señal",
+    "Calentamiento superado. Ahora, lo serio",
+    "Te sobra ki para las {quedan} que faltan",
+    "El calendario ya te mira con respeto",
+    "{hechas} victorias hoy. Ritmo de torneo",
+    "Roshi: «Acaba eso y te presento a mi profesora de aerobic»"
+  ],
+  "ultima": [
+    "Último rival en pie. Acaba con él",
+    "Combate final: tú contra la última tarea",
+    "Una más y te vas volando a casa",
+    "Solo queda una. Suelta todo el ki",
+    "Queda una. Guarda la habichuela, no te hará falta"
+  ],
+  "diaTodoHecho": [
+    "Torneo ganado. El público corea tu nombre",
+    "Calendario derrotado. Ya puedes llamar a la nube",
+    "Lista a cero. Ahora, a comer como si no hubiera mañana",
+    "No queda ni un rival en pie",
+    "Día salvado, y la Tierra ni se ha enterado",
+    "El radar no detecta más tareas. Descansa, guerrero",
+    "Roshi: «¡Bravo! Y ahora, mi clase de aerobic… por la tele»"
+  ],
+  "diaMal": [
+    "Las tareas se han fusionado. Sepáralas de una en una",
+    "{atrasadas} se han escapado en nube. ¡A por ellas!",
+    "Momento habichuela mágica: respira y elige una",
+    "El camino de la serpiente es largo, pero se llega",
+    "El calendario va ganando. Toca remontada",
+    "Gravedad por cien: normal que hoy pese",
+    "Has caído a la lona, pero aún no ha sonado la campana",
+    "Roshi: «Yo también me distraje. Llevaba bikini»"
+  ],
+  "diaVacio": [
+    "El radar no detecta ninguna tarea. Sospechoso…",
+    "Hoy no hay rivales. Día de isla y hamaca",
+    "Ni una nube en el cielo, salvo la tuya",
+    "Sin combates hoy. Hasta los guerreros descansan",
+    "Roshi: «¿Sin tareas? A la playa, a mirar… las olas»"
+  ],
+  "finde": [
+    "Hoy se entrena en el sofá",
+    "Es finde: ki en modo ahorro",
+    "Hasta el radar libra hoy. Cierra esto",
+    "Las bolas son de piedra y tú, de sofá"
+  ],
+  "ahora": [
+    "Combate en curso: {tarea}",
+    "Tu rival ahora mismo: {tarea}",
+    "Concentra todo el ki en «{tarea}»",
+    "«{tarea}» no sabe con quién se ha metido",
+    "Rastreador fijado en «{tarea}»"
+  ],
+  "casiBola": [
+    "Una tarea más y cae otra bola",
+    "El radar pita: hay una bola a una tarea de aquí",
+    "Huele a bola de dragón. Te falta una tarea"
+  ],
+  "casiShenron": [
+    "Falta una bola para despertar a Shenron",
+    "El cielo se está poniendo verde… falta una bola",
+    "Ve pensando los deseos: solo falta una bola"
+  ],
+  "deseos": [
+    "Shenron te espera con los brazos cruzados. ¡Pide algo!",
+    "Tienes deseos sin gastar y el dragón, prisa",
+    "Hay un dragón en el cielo esperando a que decidas"
+  ],
+  "personajes": {
+    "goku-nino": {
+      "nombre": "Goku",
+      "frases": [
+        "¡Hala, qué rápido! ¿Hacemos otra?",
+        "¡Con esto ya tengo hambre otra vez!",
+        "¡Qué divertido! A por la siguiente"
+      ]
+    },
+    "bulma": {
+      "nombre": "Bulma",
+      "frases": [
+        "Obvio. Con mi cerebro esto era fácil",
+        "Tachada. Soy un genio y lo sabes",
+        "Si necesitas un invento para la próxima, avisa"
+      ]
+    },
+    "roshi": {
+      "nombre": "Maestro Roshi",
+      "frases": [
+        "Jo, jo, jo… muy bien, discípulo",
+        "Trabaja duro, descansa más. Esa es mi técnica",
+        "Ahora una siestecita en la isla, ¿no?",
+        "Muy bien, muy bien… ¿Y no tendrás una amiga soltera?",
+        "¡Hecho! Ahora, a leer mis revistas… de pesca",
+        "Me sangra la nariz de la emoción. ¡De la emoción, he dicho!"
+      ]
+    },
+    "krilin": {
+      "nombre": "Krilin",
+      "frases": [
+        "¡Lo hice! ¡Y sin que me pasara nada!",
+        "Uf… esta vez sí que no la he liado",
+        "¿Has visto? ¡Yo también puedo!"
+      ]
+    },
+    "yamcha": {
+      "nombre": "Yamcha",
+      "frases": [
+        "¡Lo conseguí! Esta vez de verdad",
+        "Puar, ¿lo has visto? ¡Una menos!",
+        "El lobo solitario ataca de nuevo"
+      ]
+    },
+    "goku-nube": {
+      "nombre": "Goku",
+      "frases": [
+        "¡Nube Kinton, vamos a la siguiente!",
+        "¡Hecho! Voy volando a por otra",
+        "¡Uooh, qué bien sienta!"
+      ]
+    },
+    "chichi": {
+      "nombre": "Chi-Chi",
+      "frases": [
+        "Muy bien. Ahora a estudiar, digo, a trabajar",
+        "¡Así se hace! Pero no te despistes",
+        "Una menos. Y la cena a su hora"
+      ]
+    },
+    "oolong": {
+      "nombre": "Oolong",
+      "frases": [
+        "Vale, vale, ya está hecho. ¿Puedo irme?",
+        "Pues mira, ni tan mal",
+        "Me transformo en alguien que ya ha terminado"
+      ]
+    },
+    "pilaf": {
+      "nombre": "Pilaf",
+      "frases": [
+        "¡Ja! Un paso más para dominar el mundo",
+        "¡Excelente! Mai, Shu, ¡apuntadlo!",
+        "Mi plan perfecto avanza… creo"
+      ]
+    },
+    "shenron": {
+      "nombre": "Shenron",
+      "frases": [
+        "Tu deseo se ha cumplido: tarea terminada",
+        "Puedo conceder un deseo. Este ya está",
+        "Tarea hecha. Me retiro hasta la próxima"
+      ]
+    },
+    "goku-ssj": {
+      "nombre": "Goku SSJ",
+      "frases": [
+        "¡Esto ya está! ¡Y aún me sobra energía!",
+        "¡Ka… me… ha… me… hecho!",
+        "Siento el poder. ¡Siguiente!"
+      ]
+    },
+    "vegeta": {
+      "nombre": "Vegeta",
+      "frases": [
+        "Hmph. Una tarea no es nada para el príncipe",
+        "No te emociones, insecto. Aún quedan más",
+        "¿Eso era todo? Esperaba más resistencia"
+      ]
+    },
+    "gohan-ssj2": {
+      "nombre": "Gohan",
+      "frases": [
+        "¡No pienso parar hasta terminarlo todo!",
+        "¡Ahora sí que estoy enfadado… y productivo!",
+        "Papá estaría orgulloso"
+      ]
+    },
+    "piccolo": {
+      "nombre": "Piccolo",
+      "frases": [
+        "Bien. Pero no bajes la guardia",
+        "Concentración. Así se hace",
+        "No está mal. Sigue entrenando"
+      ]
+    },
+    "trunks": {
+      "nombre": "Trunks",
+      "frases": [
+        "Vengo del futuro: esta ya estaba hecha",
+        "Una menos. El futuro pinta mejor",
+        "Corte limpio. Siguiente objetivo"
+      ]
+    },
+    "freezer": {
+      "nombre": "Freezer",
+      "frases": [
+        "Ho, ho, ho. Qué eficiencia tan… aceptable",
+        "Una tarea menos. Qué placer destruirlas",
+        "No está mal para un simple mono"
+      ]
+    },
+    "cell": {
+      "nombre": "Cell",
+      "frases": [
+        "Perfecto. Como yo",
+        "Absorbida. Me siento más completo",
+        "La forma perfecta de terminar una tarea"
+      ]
+    },
+    "buu": {
+      "nombre": "Buu",
+      "frases": [
+        "¡Buu contento! ¡Tarea convertida en chocolate!",
+        "¡Ji, ji! ¡Otra más!",
+        "¡Buu quiere más tareas para comer!"
+      ]
+    },
+    "androide-18": {
+      "nombre": "Androide 18",
+      "frases": [
+        "Hecho. No me hagas repetirlo",
+        "Fácil. ¿Algo más?",
+        "Eficiente, como siempre"
+      ]
+    },
+    "bola-4-estrellas": {
+      "nombre": "Bola de 4 estrellas",
+      "frases": [
+        "Una bola más hacia el deseo",
+        "Brilla tanto como tu trabajo",
+        "Junta siete días así y verás"
+      ]
+    },
+    "tenshinhan": {
+      "nombre": "Ten Shin Han",
+      "frases": [
+        "Con tres ojos no se me escapa ni una",
+        "Disciplina. Una tarea detrás de otra",
+        "Bien hecho. Sigue así"
+      ]
+    },
+    "chaoz": {
+      "nombre": "Chaoz",
+      "frases": [
+        "¡Ten, lo he conseguido!",
+        "¡Hecho! ¿Puedo ir a jugar?",
+        "Con telequinesis la he tachado"
+      ]
+    },
+    "launch": {
+      "nombre": "Launch",
+      "frases": [
+        "¡Achís! Ay, ¿ya está hecha? Qué bien",
+        "¡Hecho! Y nadie ha salido volando",
+        "Cuando estornudo, las tareas desaparecen"
+      ]
+    },
+    "tao-pai-pai": {
+      "nombre": "Tao Pai Pai",
+      "frases": [
+        "Trabajo limpio. Como un profesional",
+        "Objetivo eliminado",
+        "Rápido y sin dejar rastro"
+      ]
+    },
+    "karin": {
+      "nombre": "Karin",
+      "frases": [
+        "Te has ganado una semilla. O un café",
+        "Bien, bien. Subir la torre cuesta, ¿eh?",
+        "Paciencia y constancia. Así se hace"
+      ]
+    },
+    "yajirobe": {
+      "nombre": "Yajirobe",
+      "frases": [
+        "Hecho. ¿Dónde está la comida?",
+        "Ni me he despeinado. Ahora a comer",
+        "Esto merece un buen bocata"
+      ]
+    },
+    "androide-8": {
+      "nombre": "Androide 8",
+      "frases": [
+        "¡Muy bien, amigo! ¡Una menos!",
+        "Me pone muy contento verte trabajar",
+        "¡Hola! ¡Ya está hecha!"
+      ]
+    },
+    "baba": {
+      "nombre": "Uranai Baba",
+      "frases": [
+        "Ya lo vi en mi bola: la terminarías",
+        "El futuro dice: otra tarea menos",
+        "Mi bola de cristal no falla"
+      ]
+    },
+    "abuelo-gohan": {
+      "nombre": "Abuelo Gohan",
+      "frases": [
+        "Muy bien, pequeño. Estoy orgulloso",
+        "Con calma y buen corazón, todo sale",
+        "Esta tarea ya es historia"
+      ]
+    },
+    "piccolo-daimao": {
+      "nombre": "Piccolo Daimao",
+      "frases": [
+        "¡Otra tarea conquistada por el Rey Demonio!",
+        "¡Ja, ja, ja! ¡Nadie me detiene!",
+        "El mundo, y esta lista, serán míos"
+      ]
+    },
+    "raditz": {
+      "nombre": "Raditz",
+      "frases": [
+        "Hmph. Hasta un saiyan de clase baja lo haría",
+        "Hecha. Ni ha hecho falta el rastreador",
+        "Una menos, hermanito"
+      ]
+    },
+    "nappa": {
+      "nombre": "Nappa",
+      "frases": [
+        "¡JA! ¡Tarea destrozada!",
+        "¿Ya está? ¡Quería más pelea!",
+        "Vegeta, ¿puedo hacer otra?"
+      ]
+    },
+    "ginyu": {
+      "nombre": "Ginyu",
+      "frases": [
+        "¡Pose de victoria! ¡Tarea completada!",
+        "¡Las Fuerzas Especiales nunca fallan!",
+        "¡Cambiazo! La tarea ahora es nuestra"
+      ]
+    },
+    "kaio": {
+      "nombre": "Kaio",
+      "frases": [
+        "Ja, ja… ¿lo pillas? ¡Tarea hecha!",
+        "Muy bien. Ahora a perseguir a Bubbles",
+        "Desde aquí arriba se ve genial tu lista"
+      ]
+    },
+    "dende": {
+      "nombre": "Dende",
+      "frases": [
+        "¡Qué bien! Ya está curada esta tarea",
+        "¡Hecho! Ahora todo va mejor",
+        "Me alegro mucho, de verdad"
+      ]
+    },
+    "androide-16": {
+      "nombre": "Androide 16",
+      "frases": [
+        "Tarea completada. Los pájaros están tranquilos",
+        "Bien. La naturaleza agradece tu trabajo",
+        "Hecho. Protege lo que importa"
+      ]
+    },
+    "androide-17": {
+      "nombre": "Androide 17",
+      "frases": [
+        "Hecha. ¿Siguiente reto?",
+        "Demasiado fácil",
+        "Me aburre ganar tan rápido"
+      ]
+    },
+    "mr-satan": {
+      "nombre": "Mr. Satán",
+      "frases": [
+        "¡JA, JA, JA! ¡El campeón lo ha vuelto a hacer!",
+        "¡Gracias a mí, otra tarea salvada!",
+        "¡Victoria! ¡Que suenen los aplausos!"
+      ]
+    },
+    "videl": {
+      "nombre": "Videl",
+      "frases": [
+        "¡Hecho! Y sin ayuda de nadie",
+        "Justicia servida: tarea completada",
+        "¿Quién decía que no podía?"
+      ]
+    },
+    "gotenks": {
+      "nombre": "Gotenks",
+      "frases": [
+        "¡Fusión de tarea y éxito! ¡Sí!",
+        "¡Demasiado fácil para el gran Gotenks!",
+        "¡Ataque de los fantasmas kamikaze… a la lista!"
+      ]
+    }
+  },
+  "shenron": [
+    "¡Habéis reunido las siete bolas! Pide tu deseo",
+    "Siete bolas en el cuenco. Tu deseo será concedido",
+    "Las bolas brillan… Shenron ha despertado"
+  ]
+}

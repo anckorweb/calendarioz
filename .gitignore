@@ -1,0 +1,11 @@
+node_modules/
+dist/
+datos/
+capturas/
+.DS_Store
+.publicar/
+publicacion/
+datos-*/
+web/descargas/
+importacion/
+web/.htaccess
