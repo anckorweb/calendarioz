@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /codigo
+
+Sitemap: https://calendarioz.constelladev.com/sitemap.xml

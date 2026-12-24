@@ -55,11 +55,6 @@ $('otra').addEventListener('click', () => {
   contar(); $('tareas').firstElementChild.focus();
 });
 
-// ── Álbum: los 32 visibles y los 8 ocultos, como en la app ──
-const ALBUM = { 'mr-satan': 'Mr. Satán', piccolo: 'Piccolo', 'abuelo-gohan': 'Abuelo Gohan', roshi: 'Maestro Roshi', oolong: 'Oolong', pilaf: 'Pilaf', yajirobe: 'Yajirobe', karin: 'Karin', chaoz: 'Chaoz', baba: 'Uranai Baba', 'androide-8': 'Androide 8', 'bola-4-estrellas': 'Bola de 4 estrellas', 'goku-nino': 'Goku', krilin: 'Krilin', bulma: 'Bulma', yamcha: 'Yamcha', chichi: 'Chi-Chi', launch: 'Launch', tenshinhan: 'Ten Shin Han', 'tao-pai-pai': 'Tao Pai Pai', 'piccolo-daimao': 'Piccolo Daimao', 'goku-nube': 'Goku en la nube', kaio: 'Kaio', raditz: 'Raditz', nappa: 'Nappa', vegeta: 'Vegeta', dende: 'Dende', ginyu: 'Ginyu', 'androide-16': 'Androide 16', 'androide-17': 'Androide 17', 'androide-18': 'Androide 18', videl: 'Videl' };
-$('album').innerHTML = Object.entries(ALBUM).map(([id, n]) => `<span title="${n}"><img src="img/s/${id}.webp" alt="${n}" loading="lazy"></span>`).join('')
-  + '<span class="oculto" role="img" aria-label="Sticker oculto">?</span>'.repeat(8);
-
 // ── Parallax: cada capa se mueve a su ritmo al bajar y un poco con el ratón ──
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const q = (s) => document.querySelector(s);
