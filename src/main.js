@@ -145,7 +145,7 @@ async function buscarActualizacion(aMano) {
 function dialogo(texto) { require('electron').dialog.showMessageBox(ventana || undefined, { type: 'info', title: 'CalendarioZ', message: texto, buttons: ['Vale'] }); }
 function reiniciar() { app.relaunch(); app.exit(0); }
 
-// ───────────── vigilar el archivo (cambios de Claude/CLI) ─────────────
+// ───────────── vigilar el archivo (cambios hechos desde la terminal) ─────────────
 let temporizador = null;
 function vigilar() {
   fs.mkdirSync(D.CARPETA, { recursive: true });

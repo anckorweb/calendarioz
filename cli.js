@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 'use strict';
-// CLI de CalendarioZ para las skills y tareas de Claude.
+// CalendarioZ desde la terminal.
 // node cli.js <orden> [opciones]   (ayuda: sin argumentos)
 
 const D = require('./src/datos');
@@ -178,7 +178,7 @@ function main() {
       const r = D.modificar((d) => {
         const c = cambiosDe(op, d, null);
         c.categoria = c.categoria || 'desarrollo';
-        c.origen = op.origen || 'claude';
+        c.origen = op.origen || 'cli';
         if (op['google-id']) c.google = { id: String(op['google-id']), calendarId: op['google-calendario'] ? String(op['google-calendario']) : null };
         return D.crear(d, c);
       });

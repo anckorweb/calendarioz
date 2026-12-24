@@ -1,75 +1,156 @@
-<p align="center"><img src="web/img/icono.webp" alt="Icono de CalendarioZ" width="160"></p>
+<div align="center">
+
+<img src="web/img/icono.webp" alt="Icono de CalendarioZ" width="180">
 
 # CalendarioZ
 
-**Español** · [English](README.en.md)
+### El calendario en el que tachar tareas invoca a un dragón 🐉
 
-**Un calendario gratis para Mac en el que cumplir con tus tareas tiene premio.** Cada dos tareas hechas consigues una bola de dragón. Con las siete aparece Shenron y te concede tres deseos para desbloquear personajes.
+![Precio: 0 €](https://img.shields.io/badge/precio-0_€-f4690f?style=for-the-badge)
+![Para Mac](https://img.shields.io/badge/macOS-12_o_posterior-17307d?style=for-the-badge&logo=apple&logoColor=white)
+![40 stickers](https://img.shields.io/badge/stickers-40-ffc928?style=for-the-badge)
 
-Sin cuenta, sin anuncios y sin versión de pago.
+**[⬇️ Descargar gratis](https://calendarioz.constelladev.com)** · [🎮 Probar el juego en la web](https://calendarioz.constelladev.com/#prueba) · [🇬🇧 English](README.en.md)
 
-### [Descargar gratis en calendarioz.constelladev.com](https://calendarioz.constelladev.com)
+<img src="web/img/app-semana.webp" alt="Vista de semana de CalendarioZ" width="850">
 
-![Vista de semana de CalendarioZ](web/img/app-semana.webp)
+</div>
 
-## Qué puedes hacer
+---
 
-- **Ver tu día, tu semana o tu mes** y cambiar de vista con una tecla.
-- **Mover, alargar o duplicar eventos** arrastrándolos.
-- **Repetir eventos** cada día, cada semana, cada mes o solo los días laborables.
-- **Recibir un aviso** antes de cada evento.
-- **Crear tus categorías**, con el nombre y el color que quieras.
-- **Destacar un día** con un súper recordatorio.
-- **Pegar stickers** en tus días y en tus eventos.
-- **Deshacer** cualquier cambio.
+## 📖 Índice
 
-## Las siete bolas
+- [🎯 El objetivo](#-el-objetivo)
+- [🟠 Cómo funciona](#-cómo-funciona)
+- [✨ Todo lo que hace](#-todo-lo-que-hace)
+- [🏆 Los stickers](#-los-stickers)
+- [💾 Instalación](#-instalación)
+- [⌨️ Atajos de teclado](#️-atajos-de-teclado)
+- [❓ Preguntas frecuentes](#-preguntas-frecuentes)
+- [🛠️ Para programadores](#️-para-programadores)
+- [🤝 Colaborar](#-colaborar)
 
-1. Marca tareas como hechas. Cada dos, cae una bola.
-2. Al juntar las siete, aparece Shenron y te da tres deseos.
-3. Con los deseos eliges personajes nuevos. Empiezas con 12 stickers y hay 40, ocho de ellos ocultos.
+## 🎯 El objetivo
 
-Si un día no cumples, no pierdes nada.
+Apuntar tareas es fácil. Lo difícil es hacerlas.
 
-![Pantalla para elegir personaje](web/img/app-elegir.webp)
+Los calendarios de siempre te recuerdan lo que tienes pendiente y, cuando cumples, no pasa nada. CalendarioZ nació para arreglar esa segunda parte: **que terminar algo se note**. Es un calendario completo, de los de organizarse en serio, con un motivo un poco absurdo para querer tachar la siguiente tarea.
 
-## Cómo se instala
+Y sin castigos. Aquí no hay rachas que se rompan: si un día no haces nada, tus bolas siguen donde estaban.
 
-Necesitas un Mac con macOS 12 o posterior, con chip de Apple o Intel.
+> *«Trabaja duro, descansa más. Esa es mi técnica.»*
+> — Maestro Roshi, cuando marcas una tarea
 
-1. Descarga el instalador desde [la web](https://calendarioz.constelladev.com) y ábrelo.
-2. Arrastra CalendarioZ a la carpeta Aplicaciones.
-3. Abre la app.
+## 🟠 Cómo funciona
 
-**¿Tu Mac dice que no puede verificarla?** Es normal: la app no está registrada en Apple. Ve a *Ajustes del Sistema → Privacidad y seguridad* y pulsa *Abrir igualmente*. Solo pasa la primera vez.
+```mermaid
+flowchart LR
+    A["✅ Haces 2 tareas"] --> B["🟠 Cae una bola"]
+    B --> C{"¿Tienes las 7?"}
+    C -- "Todavía no" --> A
+    C -- "¡Sí!" --> D["🐉 Aparece Shenron"]
+    D --> E["🌟 3 deseos"]
+    E --> F["🏆 3 stickers nuevos"]
+    F --> A
+```
 
-## Atajos de teclado
+Son **14 tareas por cada visita de Shenron**. Cuentan las que tienen hora; los eventos de todo el día, no. Si desmarcas una tarea, también se descuenta: el radar no se deja engañar.
+
+<div align="center">
+<img src="web/img/app-shenron.webp" alt="Shenron aparece sobre el calendario y concede tres deseos" width="700">
+</div>
+
+## ✨ Todo lo que hace
+
+| | |
+| :---: | --- |
+| 📅 | **Día, semana y mes**, con cambio de vista en una tecla |
+| 🖱️ | **Todo se arrastra**: mueve, alarga o duplica eventos sin abrir formularios |
+| 🔁 | **Eventos que se repiten**: a diario, los laborables, cada semana, cada mes o cada año |
+| 🔔 | **Avisos** antes de cada evento |
+| 🎨 | **Categorías** con tu nombre, tu color y tu orden |
+| 📌 | **Súper recordatorios** para lo que no se puede olvidar |
+| 🔍 | **Buscador** para encontrar cualquier evento |
+| ↩️ | **Deshacer y rehacer**, incluso lo que has movido o borrado |
+| 🌙 | **Modo oscuro**, según lo tengas en tu Mac |
+| 💬 | **Frases con humor** que cambian según cómo lleves el día |
+
+<div align="center">
+<img src="web/img/app-evento.webp" alt="Un evento abierto, con su categoría, repetición, color, pegatina y aviso" width="700">
+</div>
+
+## 🏆 Los stickers
+
+<div align="center">
+<img src="pegatinas/roshi.webp" alt="Maestro Roshi" width="90"> <img src="pegatinas/bulma.webp" alt="Bulma" width="90"> <img src="pegatinas/krilin.webp" alt="Krilin" width="90"> <img src="pegatinas/goku-nube.webp" alt="Goku en la nube" width="90"> <img src="pegatinas/vegeta.webp" alt="Vegeta" width="90"> <img src="pegatinas/androide-18.webp" alt="Androide 18" width="90"> <img src="pegatinas/kaio.webp" alt="Kaio" width="90">
+</div>
+
+Hay **40**, y puedes pegarlos en tus días y en tus eventos:
+
+- 🎁 **12** son tuyos desde el principio.
+- 🌟 **20** se consiguen con deseos.
+- ❓ **8** están ocultos y se van descubriendo según avanzas. No vamos a decir quiénes son.
+
+Conseguirlos todos cuesta unas 140 tareas. Para entonces, tendrás la casa ordenadísima.
+
+<div align="center">
+<img src="web/img/app-elegir.webp" alt="Pantalla para elegir personaje" width="700">
+</div>
+
+## 💾 Instalación
+
+Necesitas un Mac con **macOS 12 o posterior**, con chip de Apple o Intel.
+
+1. **Descarga** el instalador desde [calendarioz.constelladev.com](https://calendarioz.constelladev.com) y ábrelo.
+2. **Arrastra** CalendarioZ a la carpeta Aplicaciones.
+3. **Ábrelo** y apunta tu primera tarea. «Instalar CalendarioZ» también vale.
+
+> [!NOTE]
+> **¿Tu Mac dice que no puede verificar la app?** Es normal: no está registrada en Apple. Ve a **Ajustes del Sistema → Privacidad y seguridad** y pulsa **Abrir igualmente**. Solo pasa la primera vez.
+
+## ⌨️ Atajos de teclado
 
 | Tecla | Qué hace |
-| --- | --- |
-| `D` `W` `M` | Ver el día, la semana o el mes |
-| `T` | Volver a hoy |
-| `←` `→` | Ir hacia atrás o hacia delante |
-| `/` | Buscar |
-| `H` | Marcar como hecho el evento elegido |
-| `Supr` | Borrar el evento elegido |
-| `⌘Z` | Deshacer |
-| `⇧⌘Z` | Rehacer |
-| `⌥` al arrastrar | Duplicar el evento |
+| :---: | --- |
+| <kbd>D</kbd> <kbd>W</kbd> <kbd>M</kbd> | Ver el día, la semana o el mes |
+| <kbd>T</kbd> | Volver a hoy |
+| <kbd>←</kbd> <kbd>→</kbd> | Ir hacia atrás o hacia delante |
+| <kbd>/</kbd> | Buscar |
+| <kbd>H</kbd> | Marcar como hecho el evento elegido |
+| <kbd>⌫</kbd> | Borrar el evento elegido |
+| <kbd>⌘</kbd> <kbd>Z</kbd> | Deshacer |
+| <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Z</kbd> | Rehacer |
+| <kbd>⌥</kbd> + arrastrar | Duplicar el evento |
 
-## Preguntas frecuentes
+## ❓ Preguntas frecuentes
 
-**¿Cuánto cuesta?** Nada.
+<details>
+<summary><b>¿De verdad es gratis?</b></summary>
 
-**¿Dónde se guardan mis eventos?** Solo en tu ordenador. Para verlos, usa el menú *CalendarioZ → Abrir carpeta de datos*.
+Sí. No hay versión de pago, ni compras, ni anuncios, ni hace falta crear una cuenta.
+</details>
 
-**¿Hay versión para Windows o para el móvil?** De momento, solo se puede descargar para Mac.
+<details>
+<summary><b>¿Dónde se guardan mis eventos?</b></summary>
 
-**He encontrado un fallo o tengo una idea. ¿Dónde lo cuento?** En la pestaña *Issues* de este repositorio. No hace falta saber programar.
+Solo en tu ordenador. Para ver el archivo, usa el menú **CalendarioZ → Abrir carpeta de datos**.
+</details>
 
-## Para programadores
+<details>
+<summary><b>¿Hay versión para Windows o para el móvil?</b></summary>
 
-La app está hecha con Electron y JavaScript, sin frameworks. Necesitas [Node.js](https://nodejs.org).
+De momento, solo se puede descargar para Mac.
+</details>
+
+<details>
+<summary><b>¿Pierdo las bolas si un día no hago nada?</b></summary>
+
+No. Tus bolas y tus stickers se quedan contigo. Hasta los guerreros descansan.
+</details>
+
+## 🛠️ Para programadores
+
+CalendarioZ está hecho con [Electron](https://www.electronjs.org) y JavaScript, sin frameworks. Necesitas [Node.js](https://nodejs.org).
 
 ```bash
 npm install
@@ -77,19 +158,55 @@ npm start                 # abre la app
 npm run instalador-mac    # crea dist/CalendarioZ-Mac.dmg
 ```
 
-| Carpeta o archivo | Qué contiene |
+### Cómo está montado
+
+```mermaid
+flowchart TB
+    UI["🖼️ Ventana<br/><code>src/ui</code>"] <--> M["⚙️ Proceso principal<br/><code>src/main.js</code>"]
+    M <--> D["📚 Datos y repeticiones<br/><code>src/datos.js</code>"]
+    M <--> B["🟠 Bolas y deseos<br/><code>src/deseos.js</code>"]
+    T["💻 Terminal<br/><code>cli.js</code>"] <--> D
+    D <--> J[("📄 calendario.json<br/>en tu ordenador")]
+```
+
+Todo el calendario es un único archivo JSON. La app lo vigila, así que lo que cambies desde la terminal aparece al momento en la ventana:
+
+```bash
+node cli.js crear --titulo "Entrenar" --inicio 2027-01-04T08:00 --repetir laborables
+node cli.js listar --desde semana
+node cli.js          # muestra toda la ayuda
+```
+
+### Qué hay en cada sitio
+
+| | Contenido |
 | --- | --- |
-| `src/` | La aplicación |
-| `arranque/` | El inicio de la app y las actualizaciones |
-| `pegatinas/` y `personajes.json` | Los stickers y cómo se desbloquean |
-| `frases.json` | Las frases de los personajes |
-| `cli.js` | El calendario desde la terminal (`node cli.js` muestra la ayuda) |
-| `web/` | La página de descarga |
+| 📁 `src/` | La aplicación |
+| 📁 `arranque/` | El inicio de la app y las actualizaciones |
+| 📁 `pegatinas/` | Las imágenes de los stickers |
+| 📁 `fondos/` | Los fondos animados del lateral |
+| 📁 `web/` | La página de descarga |
+| 📄 `personajes.json` | Qué stickers hay y cómo se desbloquean |
+| 📄 `frases.json` | Lo que dicen los personajes |
 
-Si quieres proponer un cambio, haz una copia del repositorio (*fork*), prepáralo en una rama y envía un *pull request* explicando qué mejora.
+> [!TIP]
+> Para añadir un sticker, deja una imagen en `pegatinas/`. La app lo incluye sola como personaje por desbloquear.
 
-## Autoría
+## 🤝 Colaborar
 
-Hecho por [Constelladev](https://www.constelladev.com/).
+Toda ayuda suma, aunque no sepas programar:
 
-CalendarioZ es un proyecto gratuito hecho por fans. No es un producto oficial ni tiene relación con los titulares de Dragon Ball, cuyos personajes y marcas pertenecen a sus dueños.
+- 🐛 **¿Has visto un fallo?** Cuéntalo en [Issues](../../issues), con los pasos para repetirlo.
+- 💡 **¿Tienes una idea?** También va en [Issues](../../issues).
+- 😂 **¿Se te ocurre una frase mejor?** Están todas en `frases.json`.
+- 🧑‍💻 **¿Quieres tocar el código?** Haz un *fork*, prepara el cambio en una rama y envía un *pull request*.
+
+---
+
+<div align="center">
+
+Hecho en español y con mucha hambre de arroz por **[Constelladev](https://www.constelladev.com/)** 🍚
+
+<sub>CalendarioZ es un proyecto gratuito hecho por fans. No es un producto oficial ni tiene relación con los titulares de Dragon Ball, cuyos personajes y marcas pertenecen a sus dueños.</sub>
+
+</div>
