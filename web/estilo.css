@@ -139,3 +139,5 @@ footer p{margin:0;font-size:15px;max-width:62ch}
 .sistemas button{border:3px solid var(--tinta);background:#fff;color:var(--tinta);border-radius:12px;padding:10px 20px;font:800 17px Nunito,sans-serif;cursor:pointer}
 .sistemas [aria-pressed=true]{background:var(--sol)}
 .instalar ol[hidden]{display:none}
+.pelea{height:clamp(240px,30vw,460px);background:#0a2bb5;border-block:3px solid var(--tinta);overflow:hidden}
+.pelea img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
